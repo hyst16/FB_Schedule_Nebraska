@@ -1,6 +1,6 @@
 {
   "source_url": "https://huskers.com/sports/football/schedule",
-  "scraped_at": "2026-12-06T16:57:58.907774+00:00",
+  "scraped_at": "2026-12-07T20:38:49.125398+00:00",
   "games": [
     {
       "venue_type": "HOME",
@@ -515,6 +515,38 @@
         {
           "title": "Recap",
           "href": "https://huskers.com/news/2026/11/27/fb-vs-iowa-recap"
+        }
+      ]
+    },
+    {
+      "venue_type": "NEUTRAL",
+      "weekday": "THURSDAY",
+      "date_text": "DEC 31",
+      "status": "upcoming",
+      "result": null,
+      "kickoff": "11:00 AM CST",
+      "divider_text": "vs.",
+      "nebraska_logo_url": "https://huskers.com/imgproxy/ZiJjtEqnKPA1myTuNSKlu9ZwOxzMNJsiQimqg6svKs0/rs:fit:1980:0:0:0/g:ce:0:0/q:90/aHR0cHM6Ly9zdG9yYWdlLmdvb2dsZWFwaXMuY29tL2h1c2tlcnMtY29tLXByb2QvMjAyMy8wNi8yNy9xVkd3OVJidUZIQmxSTDU2VFBvZHBTMWhWNU5sVGlIVGt2Tk44RURlLnBuZw.png",
+      "opponent_logo_url": "https://storage.googleapis.com/huskers-com-prod/school_logos/BAZ4Ox1jW6SQbxffF0ZzRT7XCAwysNX9DxVS7q2m.svg",
+      "opponent_name": "Florida",
+      "location": "Tampa, Fla. / Raymond James Stadium",
+      "tv_network_logo_url": "https://huskers.com/imgproxy/v0y8iI71-fj74eBmLsajyo6JrbBUTtvgXXwYRY-8RnE/rs:fit:1980:0:0:0/g:ce:0:0/q:90/aHR0cHM6Ly9zdG9yYWdlLmdvb2dsZWFwaXMuY29tL2h1c2tlcnMtY29tLXByb2QvMjAyMy8wNi8zMC85UmdQQm1GU0pSMmJqNnQxV2RCS1FpSXRMZklreGNtYWpFZEVvd3ZrLnBuZw.png",
+      "links": [
+        {
+          "title": "",
+          "href": "https://www.espn.com/watch/"
+        },
+        {
+          "title": "Live Stats",
+          "href": "https://www.statbroadcast.com/events/statmonitr.php?gid=neb"
+        },
+        {
+          "title": "Radio Broadcast",
+          "href": "https://huskers.com/listen"
+        },
+        {
+          "title": "Tickets",
+          "href": "https://huskers.evenue.net/"
         }
       ]
     }

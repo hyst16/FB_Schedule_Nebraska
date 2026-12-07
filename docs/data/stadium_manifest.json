@@ -96,6 +96,17 @@
           "venue": "AWAY"
         }
       ]
+    },
+    "Florida-Raymond James Stadium-FLA.": {
+      "suggested_filename": "Florida-Raymond-James-Stadium-FLA..jpg",
+      "exists": false,
+      "used_by": [
+        {
+          "date": "Dec 31",
+          "opponent": "Florida",
+          "venue": "NEUTRAL"
+        }
+      ]
     }
   }
 }
