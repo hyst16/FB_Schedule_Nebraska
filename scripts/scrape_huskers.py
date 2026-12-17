@@ -142,8 +142,19 @@ def scrape_with_playwright():
             viewport={"width": 1400, "height": 2400},
         )
         page = ctx.new_page()
-        page.goto(SOURCE_URL, wait_until="networkidle")
-        page.wait_for_timeout(400)
+        # huskers.com keeps ad/analytics requests open, so "networkidle" can time out.
+        # Wait for the schedule markup itself instead, and retry a couple of times.
+        for attempt in range(1, 4):
+            try:
+                page.goto(SOURCE_URL, wait_until="domcontentloaded", timeout=60000)
+                page.wait_for_selector(".schedule-event-item", timeout=30000)
+                break
+            except PWTimeout:
+                print(f"Load attempt {attempt} timed out")
+                if attempt == 3:
+                    raise
+                page.wait_for_timeout(5000)
+        page.wait_for_timeout(1500)
 
         events = page.locator(".schedule-event-item")
         for i in range(events.count()):
